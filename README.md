@@ -2,6 +2,8 @@
 
 A small Windows GUI for reclaiming disk space used by WSL 2 distributions.
 
+![Main window with the list of distributions, the four actions and the log](screenshot01.png)
+
 WSL 2 stores each distribution in a virtual disk (`ext4.vhdx`). This file grows as needed but does not normally shrink when you delete files inside Linux. This tool helps you find and remove unneeded data, then compacts the file so the space becomes available in Windows again.
 
 It is based on the procedure in [WSL Disk Space Cleanup](https://helgeklein.com/blog/wsl-disk-space-cleanup/) by Helge Klein.
